@@ -7,7 +7,7 @@
     "@alt/tracing": "*",
     "@google/generative-ai": "^0.21.0",
     "amqplib": "^0.10.0",
-    "fastify": "^5.8.5"
+    "fastify": "^5.12.10"
   },
   "devDependencies": {
     "@types/amqplib": "^0.10.0",
